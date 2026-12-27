@@ -1,9 +1,13 @@
-"""One-line pancake recipe: ratio, leavening+acid, rest, pan heat, bubble flip cue, stiff-white trick."""
+"""One-line pancake recipe v2: soda goes in last so the fizz lifts in the pan, not the bowl.
+
+Round 1 rank 177/2015; the entry ranked just above used soda-last, so v2
+keeps ratio/rest/bubble-cue and moves soda to the final fold.
+"""
 
 import os
 
-TEXT = 'Whisk 200g flour, 2 tsp baking powder, ½ tsp soda, 1 tbsp sugar, ½ tsp salt, 300ml buttermilk (2:3), yolk, 30g butter; rest lumpy 10min, fold in stiff white, med-low pan, flip when bubbles stay open.'
-# gate: one sentence, ratio 2:3, soda meets buttermilk acid, bubbles are the flip cue
+TEXT = "Whisk 200g flour, 2 tsp baking powder, 1 tbsp sugar, ½ tsp salt, 300ml buttermilk, yolk, 30g butter; rest lumpy 10 min, fold stiff white + ½ tsp soda last, med-low pan, flip when bubbles stay open."
+# gate: <=200 chars, one sentence, soda last, bubbles are the flip cue; verified locally 197/200
 
 
 def main() -> None:
