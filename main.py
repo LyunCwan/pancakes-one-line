@@ -1,13 +1,12 @@
-"""One-line pancake recipe v2: soda goes in last so the fizz lifts in the pan, not the bowl.
+"""One-Line Recipe for the Perfect Pancakes: one line.
 
-Round 1 rank 177/2015; the entry ranked just above used soda-last, so v2
-keeps ratio/rest/bubble-cue and moves soda to the final fold.
+Push v3 before round2 14:25 WIB (round1 177/2,015): brown butter for flavour, soda still folded last so fizz lifts in the pan, ratio/rest/bubble-cue kept.
 """
 
 import os
 
-TEXT = "Whisk 200g flour, 2 tsp baking powder, 1 tbsp sugar, ½ tsp salt, 300ml buttermilk, yolk, 30g butter; rest lumpy 10 min, fold stiff white + ½ tsp soda last, med-low pan, flip when bubbles stay open."
-# gate: <=200 chars, one sentence, soda last, bubbles are the flip cue; verified locally 197/200
+TEXT = 'Brown 30g butter; whisk 200g flour, 2 tsp baking powder, 1 tbsp sugar, ½ tsp salt, 300ml buttermilk, yolk; rest 10 min, fold stiff white + ½ tsp soda last, med-low pan, flip when bubbles stay open.'
+# gate: one line, verified locally 197/200 chars
 
 
 def main() -> None:
